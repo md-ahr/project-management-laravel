@@ -57,8 +57,8 @@ export default function Login({
                                     <Label htmlFor="password">Password</Label>
                                     {canResetPassword && (
                                         <TextLink
-                                            href={request()}
-                                            className="ml-auto text-sm"
+                                            href={request().url}
+                                            className="ml-auto text-sm text-primary hover:text-primary/90"
                                             tabIndex={5}
                                         >
                                             Forgot password?
@@ -101,7 +101,11 @@ export default function Login({
                         {canRegister && (
                             <div className="text-center text-sm text-muted-foreground">
                                 Don't have an account?{' '}
-                                <TextLink href={register()} tabIndex={5}>
+                                <TextLink
+                                    href={register().url}
+                                    className="text-primary hover:text-primary/90"
+                                    tabIndex={5}
+                                >
                                     Sign up
                                 </TextLink>
                             </div>

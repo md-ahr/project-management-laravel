@@ -60,7 +60,12 @@ export default function ForgotPassword({ status }: { status?: string }) {
 
                 <div className="space-x-1 text-center text-sm text-muted-foreground">
                     <span>Or, return to</span>
-                    <TextLink href={login()}>log in</TextLink>
+                    <TextLink
+                        href={login().url}
+                        className="text-primary hover:text-primary/90"
+                    >
+                        log in
+                    </TextLink>
                 </div>
             </div>
         </AuthLayout>
