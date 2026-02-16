@@ -20,6 +20,16 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Fail Fast: Detect Missing Laravel Cloud DB Config
+    |--------------------------------------------------------------------------
+    |
+    | When DB_CONNECTION=mysql but DB_HOST is 127.0.0.1 (default) and we're
+    | in production, Laravel Cloud likely didn't inject DB vars. Fail fast.
+    |
+    */
+
+    /*
+    |--------------------------------------------------------------------------
     | Database Connections
     |--------------------------------------------------------------------------
     |
